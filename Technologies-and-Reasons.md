@@ -10,6 +10,6 @@ You'll see a theme here: I hate starting a new project with outdated/surpassed t
 ## AngleSharp
 Handles login and data grab in one tool. HAP was alternative for data but that left us with the login issue. I thought Selenium - though a gret test tool was a hack for the login in problem.
 
-##MongoDB
+## MongoDB
 Easy to get up and running for test and easy to host offline. Can refactor to SQL if necessary but I didnt want to get bogged down with another learning curve until I had functionality. Plus, relational DBs in 2018? *and* this is super-simple, single-table, single-index DB -- SQL is overkill.
 
