@@ -1,3 +1,7 @@
 Welcome to the gimme-the-data wiki!
 
 Let's use this thing instead of a boring old README
+1. [Open Items](https://github.com/webpropopuli/gimme-the-data/wiki/2DO-List)
+2. [Details] (tbd)
+3. [Choics made](https://github.com/webpropopuli/gimme-the-data/wiki/2DO-List)
+ 
